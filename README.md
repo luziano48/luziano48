@@ -3,8 +3,7 @@
 # Luziano Domingos
 
 **Software Developer · Startup Builder · Tech Entrepreneur**
-
-*Transformo ideias em produtos digitais e construo tecnologia para resolver problemas reais.*  
+ 
 *I turn ideas into digital products and build technology to solve real problems.*
 
 [GitHub](https://github.com/luziano48)
@@ -17,15 +16,13 @@
 
 Sou estudante de Engenharia Informática, desenvolvedor de software e fundador de startups, baseado em Angola. Interesso-me por tecnologia, inovação e pela criação de produtos digitais que respondam a necessidades concretas.
 
-I’m a Computer Engineering student, software developer and startup founder based in Angola. I’m interested in technology, innovation and building digital products that address real needs.
-
 ## Fundador e negócios · Founder & ventures
 
 ### Tickr
 
 <img src="./tickr_logo/tickr-banner.jpg" alt="Tickr" width="100%">
 
-**Tickr** é uma plataforma angolana de tecnologia para eventos que liga organizadores, bilhética, fornecedores e patrocinadores.
+
 
 **Tickr** is an Angolan event technology platform connecting organizers, ticketing, suppliers and sponsors.
 
@@ -43,8 +40,7 @@ Technologies I’ve explored and used to build projects.
 | **Inteligência artificial e dados · Artificial intelligence & data** | Exploração contínua · Ongoing exploration |
 
 ## Projetos em destaque · Featured projects
-
-Ainda não há projetos públicos confirmados para destacar aqui.  
+  
 There are no confirmed public projects to feature here yet.
 
 ## Interesses atuais · Current interests
