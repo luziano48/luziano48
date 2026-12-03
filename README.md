@@ -1,40 +1,73 @@
+<div align="center">
 
-<h1 align="center">Hi, I'm Luziano Domingos 👋</h1>
+# Luziano Domingos
 
-<h3 align="center">
-Software Developer | Startup Builder | Tech Entrepreneur
-</h3>
+**Software Developer · Startup Builder · Tech Entrepreneur**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Startup-Builder-green?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Software-Developer-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Tech-Entrepreneur-purple?style=for-the-badge" />
-</p>
+*Transformo ideias em produtos digitais e construo tecnologia para resolver problemas reais.*  
+*I turn ideas into digital products and build technology to solve real problems.*
+
+[GitHub](https://github.com/luziano48)
+
+</div>
 
 ---
 
-### About Me
+## Sobre mim · About me
 
-- 🎓 Computer Engineering Student
-- 🚀 Founder of Tickr
-- 💻 Building digital products and technology solutions
-- 🌍 Interested in global startups and innovation
-- 🤖 Exploring Artificial Intelligence
+Sou estudante de Engenharia Informática, desenvolvedor de software e fundador de startups, baseado em Angola. Interesso-me por tecnologia, inovação e pela criação de produtos digitais que respondam a necessidades concretas.
 
-### Tech Stack
+I’m a Computer Engineering student, software developer and startup founder based in Angola. I’m interested in technology, innovation and building digital products that address real needs.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+## Fundador e negócios · Founder & ventures
 
-### Current Focus
+### Tickr
 
-Building startups, developing software and exploring emerging technologies.
+<img src="./tickr_logo/logo1.PNG" alt="Tickr" width="100%">
 
-### My Philosophy
+**Tickr** é uma plataforma angolana de tecnologia para eventos que liga organizadores, bilhética, fornecedores e patrocinadores.
 
-**Think Big. Build Smart. Scale Globally.**
+**Tickr** is an Angolan event technology platform connecting organizers, ticketing, suppliers and sponsors.
+
+## Tecnologias e ferramentas · Technology & tools
+
+Tecnologias com que tenho explorado e desenvolvido projetos.  
+Technologies I’ve explored and used to build projects.
+
+| Área · Area | Tecnologias · Technologies |
+| --- | --- |
+| **Desenvolvimento frontend · Frontend development** | JavaScript · React · Vite · Tailwind CSS |
+| **Backend e bases de dados · Backend & database** | Python · Supabase |
+| **Desenvolvimento mobile · Mobile development** | — |
+| **Ferramentas de desenvolvimento · Developer tools** | Git |
+| **Inteligência artificial e dados · Artificial intelligence & data** | Exploração contínua · Ongoing exploration |
+
+## Projetos em destaque · Featured projects
+
+Ainda não há projetos públicos confirmados para destacar aqui.  
+There are no confirmed public projects to feature here yet.
+
+## Interesses atuais · Current interests
+
+Inteligência Artificial · Agentes de IA · RAG · MCP · Análise de dados · Business Intelligence · Arquitetura de software · Criação de negócios de tecnologia  
+Artificial Intelligence · AI Agents · RAG · MCP · Data Analytics · Business Intelligence · Software Architecture · Venture Building
+
+## Estatísticas GitHub · GitHub analytics
+
+<div align="center">
+
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=luziano48&show_icons=true&hide_title=true&hide_border=true&bg_color=00000000&text_color=808080&icon_color=999999&ring_color=999999" alt="Estatísticas GitHub de Luziano · Luziano's GitHub statistics">
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luziano48&layout=compact&hide_border=true&bg_color=00000000&text_color=808080&title_color=808080" alt="Linguagens mais usadas · Most used languages">
+<img height="150" src="https://streak-stats.demolab.com?user=luziano48&hide_border=true&background=00000000&ring=999999&fire=999999&currStreakLabel=808080&sideLabels=808080&currStreakNum=808080&sideNums=808080&dates=808080" alt="Sequência de contribuições · Contribution streak">
+
+</div>
+
+## Filosofia · Philosophy
+
+<div align="center">
+
+**THINK BIG. BUILD SMART. SCALE GLOBALLY.**
+
+**PENSA GRANDE. CONSTRÓI COM INTELIGÊNCIA. CRESCE GLOBALMENTE.**
+
+</div>
