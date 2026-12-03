@@ -23,7 +23,7 @@ I’m a Computer Engineering student, software developer and startup founder bas
 
 ### Tickr
 
-<img src="./tickr_logo/logo1.PNG" alt="Tickr" width="100%">
+<img src="./tickr_logo/tickr-banner.jpg" alt="Tickr" width="100%">
 
 **Tickr** é uma plataforma angolana de tecnologia para eventos que liga organizadores, bilhética, fornecedores e patrocinadores.
 
